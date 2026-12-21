@@ -1,0 +1,50 @@
+{
+  "ru_lemma": {
+    "raw_tokens": [
+      5294,
+      4880
+    ],
+    "normalized_tokens": [
+      4051,
+      3855
+    ],
+    "vocabulary": 2894,
+    "intersection": 502,
+    "multiset_intersection": 1313,
+    "tf_cosine": 0.5037296441304098,
+    "bigram_cosine": 0.07602300841375237,
+    "tfidf_cosine": 0.46097460733903156
+  },
+  "en_lemma": {
+    "raw_tokens": [
+      1120,
+      1147
+    ],
+    "normalized_tokens": [
+      534,
+      668
+    ],
+    "vocabulary": 624,
+    "intersection": 36,
+    "multiset_intersection": 51,
+    "tf_cosine": 0.06395521955006388,
+    "bigram_cosine": 0.0013829142353412372,
+    "tfidf_cosine": 0.03455743433042501
+  },
+  "en_stem": {
+    "raw_tokens": [
+      1120,
+      1147
+    ],
+    "normalized_tokens": [
+      536,
+      671
+    ],
+    "vocabulary": 614,
+    "intersection": 38,
+    "multiset_intersection": 49,
+    "tf_cosine": 0.05184097488460229,
+    "bigram_cosine": 0.0,
+    "tfidf_cosine": 0.027871917767865167
+  }
+}
